@@ -1,0 +1,31 @@
+{
+  "cafe": [
+    {
+      "id": "c1",
+      "title": "Opening hours",
+      "text": "Harbor Cafe opens Monday to Saturday, 8 AM to 6 PM. Sunday is closed."
+    },
+    {
+      "id": "c2",
+      "title": "Reservations",
+      "text": "Reservations are available for groups of up to six guests. Larger groups should contact the cafe."
+    },
+    {
+      "id": "c3",
+      "title": "Menu",
+      "text": "Harbor Cafe serves coffee, tea, sandwiches and vegetarian salads."
+    }
+  ],
+  "studio": [
+    {
+      "id": "s1",
+      "title": "Appointments",
+      "text": "Maple Studio offers appointments Tuesday to Friday, 10 AM to 5 PM."
+    },
+    {
+      "id": "s2",
+      "title": "Cancellation",
+      "text": "Appointments can be cancelled up to 24 hours in advance."
+    }
+  ]
+}

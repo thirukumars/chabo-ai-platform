@@ -1,0 +1,13 @@
+{
+  "name": "chabo-ai-platform-showcase",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local portfolio demo of workspace-scoped knowledge retrieval",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node demo/server.cjs",
+    "test": "node --test demo/test.cjs"
+  }
+}

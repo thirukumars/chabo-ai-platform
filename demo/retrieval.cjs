@@ -1,0 +1,3 @@
+function retrieve(documents, question){const tokens=new Set(question.toLowerCase().match(/[a-z0-9]+/g)||[]);const stop=new Set(["the","a","an","is","are","to","of","in","can","i","what","when","do","you","your","how","for","and","on","it"]);return documents.map(d=>({ ...d,score:(`${d.title} ${d.text}`.toLowerCase().match(/[a-z0-9]+/g)||[]).reduce((n,w)=>n+(tokens.has(w)&&!stop.has(w)?1:0),0)})).filter(d=>d.score>0).sort((a,b)=>b.score-a.score).slice(0,2)}
+function answer(documents,question){const matches=retrieve(documents,question);return {answer:matches.length?matches.map(x=>x.text).join(" "):"I couldn't find that in this workspace's sample knowledge base.",sources:matches.map(x=>({id:x.id,title:x.title}))}}
+module.exports = { retrieve, answer };
